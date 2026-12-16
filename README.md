@@ -25,7 +25,7 @@ Ejemplo de curso dentro de una carpeta:
 }
 ```
 
-3. El campo `icon` debe ser una clave de `ICONS`. Las que ya existen son `formacion` (birrete), `documento`, `bombilla`, `tecnicos` (caja de herramientas) y `ruido` (altavoz). Para un icono nuevo, añade su SVG en `ICONS` con la misma clave.
+3. El campo `icon` debe ser una clave de `ICONS`. Las que ya existen son `formacion` (birrete), `documento`, `bombilla`, `tecnicos` (caja de herramientas), `ruido` (altavoz) y `registro` (portapapeles con firma). Para un icono nuevo, añade su SVG en `ICONS` con la misma clave.
 4. Guarda, haz commit y `git push` a `main`. Render actualiza la web solo.
 
 No pongas contraseñas en este repositorio ni en la página.
