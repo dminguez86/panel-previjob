@@ -207,7 +207,7 @@ footer{
  * Sin enlace todavía: { id, name, icon, color }  (se muestra como «Próximamente»)
  * Las carpetas se abren en #id (o #padre/hija si hay varios niveles).
  * El campo icon debe coincidir con una clave de ICONS.
- * Iconos: "formacion", "documento", "bombilla", "tecnicos", "ruido", "registro" (portapapeles con firma), "tomadatos" (cámara), "gamificacion" (mando de juego).
+ * Iconos: "formacion", "documento", "bombilla", "tecnicos", "ruido", "registro" (portapapeles con firma), "tomadatos" (cámara), "gamificacion" (mando de juego), "escape" (puerta de salida).
  * Carpeta vacía: añade empty: "texto" para el aviso.
  * git add -A && git commit && git push  — Render actualiza la web solo.
  * No incluyas contraseñas.
@@ -269,7 +269,15 @@ const TOOLS = [
     icon: "gamificacion",
     color: "linear-gradient(160deg,#be123c,#fb7185)",
     empty: "Próximamente — aquí irán los juegos de gamificación PRL.",
-    items: []
+    items: [
+      {
+        id: "escape-riesgos-oficina",
+        name: "Escape Riesgos en oficina",
+        href: "https://view.genially.com/6966a899cacf42fa57825d4c",
+        icon: "escape",
+        color: "linear-gradient(160deg,#c2410c,#fb923c)"
+      }
+    ]
   }
 ];
 
@@ -283,6 +291,7 @@ const ICONS = {
   tomadatos: '<svg viewBox="0 0 64 64" aria-hidden="true"><path d="M10 20h9l4-6h18l4 6h9a5 5 0 0 1 5 5v24a5 5 0 0 1-5 5H10a5 5 0 0 1-5-5V25a5 5 0 0 1 5-5z"/><circle cx="32" cy="37" r="11" fill="#5b21b6"/><circle cx="32" cy="37" r="6.5"/><circle cx="49" cy="28" r="2.2" fill="#5b21b6"/></svg>',
   gamificacion: '<svg viewBox="0 0 64 64" aria-hidden="true"><path d="M19 18h26c8.3 0 14 6.6 15.2 15.4l1.6 11.8c.7 5.3-3.4 9.8-8.6 9.8-3 0-5.7-1.5-7.3-4l-3.4-5H21.5l-3.4 5c-1.6 2.5-4.3 4-7.3 4-5.2 0-9.3-4.5-8.6-9.8l1.6-11.8C5 24.6 10.7 18 19 18z"/><path d="M18 28v10M13 33h10" fill="none" stroke="#be123c" stroke-width="3.6" stroke-linecap="round"/><circle cx="44" cy="29.5" r="3" fill="#be123c"/><circle cx="50" cy="35.5" r="3" fill="#be123c"/><circle cx="38" cy="35.5" r="3" fill="#be123c"/><circle cx="44" cy="41.5" r="3" fill="#be123c"/></svg>'
 };
+ICONS.escape = '<svg viewBox="0 0 64 64" aria-hidden="true"><path d="M12 58V10a4 4 0 0 1 4-4h24a4 4 0 0 1 4 4v48z"/><circle cx="36" cy="33" r="2.6" fill="#c2410c"/><path d="M8 58h48" fill="none" stroke="#fff" stroke-width="3.2" stroke-linecap="round"/><path d="M48 22h10M53 17l5 5-5 5" fill="none" stroke="#fff" stroke-width="3.4" stroke-linecap="round" stroke-linejoin="round"/></svg>';
 
 const grid = document.getElementById("grid");
 const nav = document.getElementById("nav");
