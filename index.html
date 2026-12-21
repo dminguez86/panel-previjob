@@ -207,7 +207,7 @@ footer{
  * Sin enlace todavía: { id, name, icon, color }  (se muestra como «Próximamente»)
  * Las carpetas se abren en #id (o #padre/hija si hay varios niveles).
  * El campo icon debe coincidir con una clave de ICONS.
- * Iconos: "formacion", "documento", "bombilla", "tecnicos", "ruido", "registro" (portapapeles con firma), "tomadatos" (cámara), "gamificacion" (mando de juego), "escape" (puerta de salida), "lugares" (edificio de trabajo).
+ * Iconos: "formacion", "documento", "bombilla", "tecnicos", "ruido", "registro" (portapapeles con firma), "tomadatos" (cámara), "gamificacion" (mando de juego), "escape" (puerta de salida), "lugares" (edificio de trabajo), "cocina" (gorro de chef), "fuego" (llama).
  * Carpeta vacía: añade empty: "texto" para el aviso.
  * git add -A && git commit && git push  — Render actualiza la web solo.
  * No incluyas contraseñas.
@@ -283,6 +283,69 @@ const TOOLS = [
         href: "https://view.genially.com/68708ca458f082a182951785",
         icon: "lugares",
         color: "linear-gradient(160deg,#1d4ed8,#60a5fa)"
+      },
+      {
+        id: "caos-cocina",
+        name: "Caos en la cocina",
+        href: "https://view.genially.com/6967539489e26a335c0b5aa9",
+        icon: "cocina",
+        color: "linear-gradient(160deg,#047857,#34d399)"
+      },
+      {
+        id: "fireman",
+        name: "Conviértete en un fireman",
+        href: "https://view.genially.com/68948be73168c628c137ed05",
+        icon: "fuego",
+        color: "linear-gradient(160deg,#991b1b,#ef4444)"
+      },
+      {
+        id: "agresiones",
+        name: "Actuación ante agresiones en locales comerciales",
+        href: "https://view.genially.com/69a9d13a37b2277a7025d4f8",
+        icon: "escudo",
+        color: "linear-gradient(160deg,#a21caf,#e879f9)"
+      },
+      {
+        id: "caida-escalera",
+        name: "Accidente de trabajo: Caída desde escalera",
+        href: "https://view.genially.com/6871ea7a1323acc7fb73d5d6",
+        icon: "escalera",
+        color: "linear-gradient(160deg,#334155,#64748b)"
+      },
+      {
+        id: "in-itinere",
+        name: "Accidente de trabajo in itinere",
+        href: "https://view.genially.com/69af2a1d2f9d75c2c2817382",
+        icon: "coche",
+        color: "linear-gradient(160deg,#3730a3,#818cf8)"
+      },
+      {
+        id: "primeros-auxilios",
+        name: "Primeros auxilios",
+        href: "https://view.genially.com/68dfcafe7646137603fa26fc",
+        icon: "auxilios",
+        color: "linear-gradient(160deg,#0e7490,#22d3ee)"
+      },
+      {
+        id: "acoso-laboral",
+        name: "Acoso laboral",
+        href: "https://view.genially.com/69a87dc7d86943b626c69c0b",
+        icon: "acoso",
+        color: "linear-gradient(160deg,#be185d,#f472b6)"
+      },
+      {
+        id: "plan-emergencias",
+        name: "Scape Room Plan de Emergencias",
+        href: "https://view.genially.com/677240a3662ec4b5cd6aef5b",
+        icon: "emergencia",
+        color: "linear-gradient(160deg,#4d7c0f,#84cc16)"
+      },
+      {
+        id: "productos-quimicos",
+        name: "Productos químicos",
+        href: "https://view.genially.com/6a43f8235f05f4c1608a90ab",
+        icon: "quimicos",
+        color: "linear-gradient(160deg,#a16207,#facc15)"
       }
     ]
   }
@@ -298,6 +361,15 @@ const ICONS = {
   tomadatos: '<svg viewBox="0 0 64 64" aria-hidden="true"><path d="M10 20h9l4-6h18l4 6h9a5 5 0 0 1 5 5v24a5 5 0 0 1-5 5H10a5 5 0 0 1-5-5V25a5 5 0 0 1 5-5z"/><circle cx="32" cy="37" r="11" fill="#5b21b6"/><circle cx="32" cy="37" r="6.5"/><circle cx="49" cy="28" r="2.2" fill="#5b21b6"/></svg>',
   gamificacion: '<svg viewBox="0 0 64 64" aria-hidden="true"><path d="M19 18h26c8.3 0 14 6.6 15.2 15.4l1.6 11.8c.7 5.3-3.4 9.8-8.6 9.8-3 0-5.7-1.5-7.3-4l-3.4-5H21.5l-3.4 5c-1.6 2.5-4.3 4-7.3 4-5.2 0-9.3-4.5-8.6-9.8l1.6-11.8C5 24.6 10.7 18 19 18z"/><path d="M18 28v10M13 33h10" fill="none" stroke="#be123c" stroke-width="3.6" stroke-linecap="round"/><circle cx="44" cy="29.5" r="3" fill="#be123c"/><circle cx="50" cy="35.5" r="3" fill="#be123c"/><circle cx="38" cy="35.5" r="3" fill="#be123c"/><circle cx="44" cy="41.5" r="3" fill="#be123c"/></svg>'
 };
+ICONS.cocina = '<svg viewBox="0 0 64 64" aria-hidden="true"><path d="M18 36a10 10 0 0 1-2-19.8A12 12 0 0 1 32 8a12 12 0 0 1 16 8.2A10 10 0 0 1 46 36v6H18z"/><rect x="18" y="45" width="28" height="9" rx="2.5"/><path d="M26 30v8M32 28v10M38 30v8" fill="none" stroke="#047857" stroke-width="3" stroke-linecap="round"/></svg>';
+ICONS.fuego = '<svg viewBox="0 0 64 64" aria-hidden="true"><path d="M32 4c2 10-12 16-12 32a12 12 0 0 0 0 0c0 11 5.4 22 12 22s16-6 16-20c0-9-5-14-7-20-1 5-3 8-6 9 2-9 0-17-3-23z"/><path d="M32 58c-5 0-8-4-8-9 0-6 5-9 6-14 2 4 7 7 7 13 0 5-1.5 10-5 10z" fill="#dc2626"/></svg>';
+ICONS.escudo = '<svg viewBox="0 0 64 64" aria-hidden="true"><path d="M32 4 10 12v16c0 14 9.5 25.5 22 30 12.5-4.5 22-16 22-30V12z"/><path d="M22 31l7 7 13-14" fill="none" stroke="#a21caf" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/></svg>';
+ICONS.escalera = '<svg viewBox="0 0 64 64" aria-hidden="true"><path d="M20 6 12 58M44 6l8 52M18 16h28M16.5 27h31M15 38h34M13.5 49h37" fill="none" stroke="#fff" stroke-width="4.4" stroke-linecap="round"/></svg>';
+ICONS.coche = '<svg viewBox="0 0 64 64" aria-hidden="true"><path d="M14 30l5-12a5 5 0 0 1 4.6-3h16.8a5 5 0 0 1 4.6 3l5 12a6 6 0 0 1 4 5.6V48h-6v5h-7v-5H23v5h-7v-5h-6V35.6a6 6 0 0 1 4-5.6z"/><path d="M19.5 29l3.5-9h18l3.5 9z" fill="#3730a3"/><circle cx="19" cy="39" r="3.4" fill="#3730a3"/><circle cx="45" cy="39" r="3.4" fill="#3730a3"/></svg>';
+ICONS.auxilios = '<svg viewBox="0 0 64 64" aria-hidden="true"><rect x="6" y="16" width="52" height="40" rx="7"/><path d="M24 16v-5a3 3 0 0 1 3-3h10a3 3 0 0 1 3 3v5" fill="none" stroke="#fff" stroke-width="4"/><path d="M32 26v20M22 36h20" fill="none" stroke="#0e7490" stroke-width="6" stroke-linecap="round"/></svg>';
+ICONS.acoso = '<svg viewBox="0 0 64 64" aria-hidden="true"><path d="M12 8h40a6 6 0 0 1 6 6v26a6 6 0 0 1-6 6H28L16 56v-10h-4a6 6 0 0 1-6-6V14a6 6 0 0 1 6-6z"/><path d="M32 16v14" fill="none" stroke="#be185d" stroke-width="5" stroke-linecap="round"/><circle cx="32" cy="37.5" r="3" fill="#be185d"/></svg>';
+ICONS.emergencia = '<svg viewBox="0 0 64 64" aria-hidden="true"><rect x="4" y="14" width="56" height="36" rx="5"/><circle cx="22" cy="21.5" r="3.6" fill="#4d7c0f"/><path d="M21 27l-5 8 4 2M21 27l3 8 5 7M24 35l-6 7M22 29l6 3" fill="none" stroke="#4d7c0f" stroke-width="3.2" stroke-linecap="round" stroke-linejoin="round"/><path d="M36 22h14v20H36z" fill="none" stroke="#4d7c0f" stroke-width="3"/><path d="M30 32h12M38 28l4 4-4 4" fill="none" stroke="#4d7c0f" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/></svg>';
+ICONS.quimicos = '<svg viewBox="0 0 64 64" aria-hidden="true"><path d="M24 6h16M27 6v18L10 52a4 4 0 0 0 3.5 6h37a4 4 0 0 0 3.5-6L37 24V6" fill="#fff" stroke="#fff" stroke-width="4" stroke-linejoin="round" stroke-linecap="round"/><path d="M17 44h30l4.5 9h-39z" fill="#a16207"/><circle cx="30" cy="36" r="2.4" fill="#a16207"/><circle cx="36" cy="40" r="1.8" fill="#a16207"/></svg>';
 ICONS.lugares = '<svg viewBox="0 0 64 64" aria-hidden="true"><path d="M8 58V24l16-8v8l16-8v8l16-8v42z"/><path d="M16 34h6M28 34h6M40 34h6M16 44h6M28 44h6M40 44h6" fill="none" stroke="#1d4ed8" stroke-width="3.4" stroke-linecap="round"/><rect x="28" y="50" width="8" height="8" fill="#1d4ed8"/></svg>';
 ICONS.escape = '<svg viewBox="0 0 64 64" aria-hidden="true"><path d="M12 58V10a4 4 0 0 1 4-4h24a4 4 0 0 1 4 4v48z"/><circle cx="36" cy="33" r="2.6" fill="#c2410c"/><path d="M8 58h48" fill="none" stroke="#fff" stroke-width="3.2" stroke-linecap="round"/><path d="M48 22h10M53 17l5 5-5 5" fill="none" stroke="#fff" stroke-width="3.4" stroke-linecap="round" stroke-linejoin="round"/></svg>';
 
