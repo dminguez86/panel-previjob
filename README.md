@@ -19,7 +19,7 @@ Ejemplo de curso dentro de una carpeta:
 {
   id: "ruido",
   name: "Curso de ruido",
-  href: "https://curso-ruido-prl.onrender.com",
+  href: "https://cursos-prl-previjob.onrender.com/ruido-prl/",
   icon: "ruido",
   color: "linear-gradient(160deg,#0f7b6c,#14b8a6)"
 }
